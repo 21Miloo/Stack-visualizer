@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stack Visualizer</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Stack 🪫</h1>
+
+      <div class="container">
+        <div class="container-input">
+          <p>Top: <span id="topValue"> - </span></p>
+
+          <input type="text" id="valueInput" placeholder="Value" />
+          <button id="pushBtn">Push</button>
+          <button id="popBtn">Pop</button>
+        </div>
+
+        <div class="container-stack">
+          <h2>Graphical View</h2>
+          <ol id="stack">
+
+          </ol>
+        </div>
+      </div>
+    </main>
+    <script src="stack.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
